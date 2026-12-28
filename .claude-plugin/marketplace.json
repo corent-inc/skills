@@ -1,0 +1,15 @@
+{
+  "name": "corent",
+  "description": "Skills for building and creating with Corent, one API for every AI model.",
+  "owner": {
+    "name": "Corent",
+    "email": "support@corent.tech"
+  },
+  "plugins": [
+    {
+      "name": "corent",
+      "source": "./",
+      "description": "Build with the Corent API, and make films, product reels, character series, storyboards, ad variations and explainers."
+    }
+  ]
+}

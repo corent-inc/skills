@@ -1,0 +1,13 @@
+{
+  "name": "corent",
+  "description": "Build with the Corent API, and make films, product reels, character series, storyboards, ad variations and explainers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Corent",
+    "url": "https://corent.tech"
+  },
+  "homepage": "https://corent.tech/docs",
+  "repository": "https://github.com/corent-inc/skills",
+  "license": "MIT",
+  "keywords": ["corent", "image", "video", "film", "speech", "ai-models"]
+}
